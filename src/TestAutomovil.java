@@ -1,6 +1,6 @@
 public class TestAutomovil {
     public static void main(String[] args) {
-        Automovil miCoche = new Automovil("Citroen", "C4", 1989);
+        Automovil miCoche = new Automovil("Citroen", "C4", 1979);
         miCoche.mostrarInformacion();
         System.out.println("---------");
         System.out.println(miCoche);
