@@ -1,9 +1,11 @@
 public class Automovil {
+    //Creamos las variables
     private String marca, modelo;
     private int anio;
-
+    //Esta no se puede cambiar
     public static final int ANIO_PRIMER_AUTOMOVIL = 1886;
-
+    //Creamso los constructores y los getters y los setter
+    //Nos aseguramos de que no haya errores y si los hay ,avise
     public Automovil(String marca, String modelo, int anio) {
         this.marca = marca;
         this.modelo = modelo;
@@ -43,7 +45,7 @@ public class Automovil {
         }
         this.anio = anio;
     }
-
+    //Creamos los metodos toString y el mostrarInformacion
     @Override
     public String toString() {
         return "Automovil{" +
